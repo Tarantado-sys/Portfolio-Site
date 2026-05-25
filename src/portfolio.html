@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zildjian — Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Fira+Code:wght@300;400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo"><span>//</span> dev.portfolio</a>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+
+      <div class="fade-in">
+        <p class="hero-label">Frontend Developer</p>
+        <h1 class="hero-title">
+          Zildjian<br>
+          <em>Santos</em>
+        </h1>
+        <p class="hero-sub">
+          I learn by <strong>breaking things</strong> — then figuring out exactly why they broke.
+          Frontend dev working with HTML, CSS &amp; a sprinkle of JS, plus diving into C for the low-level stuff.
+          <br><br>
+          Open for <strong>small projects &amp; freelance work.</strong>
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">See my work</a>
+          <a href="#contact" class="btn btn-ghost">Hire me</a>
+        </div>
+      </div>
+
+      <div class="code-window fade-in">
+        <div class="code-header">
+          <div class="dot red"></div>
+          <div class="dot yellow"></div>
+          <div class="dot green"></div>
+          <span class="code-title">about_me.c</span>
+        </div>
+        <div class="code-body">
+<pre><span class="ln">1</span>  <span class="cm">/* how I actually learn */</span>
+<span class="ln">2</span>  <span class="kw">#include</span> <span class="st">&lt;stdio.h&gt;</span>
+<span class="ln">3</span>
+<span class="ln">4</span>  <span class="ty">int</span> <span class="fn">main</span>() {
+<span class="ln">5</span>    <span class="ty">int</span> skill = <span class="num">0</span>;
+<span class="ln">6</span>    <span class="ty">bool</span> done = <span class="num">false</span>;
+<span class="ln">7</span>
+<span class="ln">8</span>    <span class="kw">while</span> (!done) {
+<span class="ln">9</span>      <span class="fn">build</span>(something);
+<span class="ln">10</span>     <span class="fn">break_it</span>(on_purpose);
+<span class="ln">11</span>     skill<span class="op">++</span>;
+<span class="ln">12</span>   }
+<span class="ln">13</span>
+<span class="ln">14</span>   <span class="fn">printf</span>(<span class="st">"still learning\n"</span>);
+<span class="ln">15</span>   <span class="kw">return</span> skill;
+<span class="ln">16</span> }</pre>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+  <div class="container">
+    <p class="section-tag">// about</p>
+    <h2 class="section-title">How I work.</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm a <strong>beginner frontend developer</strong> who believes the fastest way to
+          learn is to build something, watch it break, and figure out why. That's how I actually
+          understand web stuff, not by memorizing docs, but by messing with real code.
+        </p>
+        <p>
+          On the frontend, I make <strong>clean, simple websites</strong> that look good and
+          work right on any screen. I spend a lot of time on the details: spacing, layout,
+          broken UI elements. The small stuff matters.
+        </p>
+        <p>
+          I'm also learning <strong>C programming</strong>, not for web work, but to understand
+          how computers actually process things. It's made me a more logical thinker and a
+          better problem solver overall.
+        </p>
+        <p>
+          Right now I'm <strong>taking on freelance work</strong>, small sites, landing pages,
+          layout fixes. I won't pretend I know everything. But I'll get the work done and
+          come out of it knowing more than I did before.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-item">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Tracks I'm learning at once — web frontend and systems C</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">∞</div>
+          <div class="stat-label">Bugs introduced on purpose, then fixed to actually understand them</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">Open</div>
+          <div class="stat-label">Available for small projects, landing pages, and layout fixes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills-section">
+  <div class="container">
+    <p class="section-tag">// skills</p>
+    <h2 class="section-title">What I work with.</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-card-header">
+          <div class="skill-icon frontend">&lt;/&gt;</div>
+          <h3 class="skill-card-title">Frontend</h3>
+        </div>
+        <ul class="skill-list">
+          <li><span class="label">HTML5 — semantic markup</span> <span class="skill-badge">solid</span></li>
+          <li><span class="label">CSS3 — layouts &amp; responsive</span> <span class="skill-badge">solid</span></li>
+          <li><span class="label">JavaScript — DOM &amp; basics</span> <span class="skill-badge learning">exploring</span></li>
+          <li><span class="label">Responsive / mobile design</span> <span class="skill-badge">solid</span></li>
+          <li><span class="label">Layout debugging</span> <span class="skill-badge">solid</span></li>
+          <li><span class="label">UI fixes &amp; polish</span> <span class="skill-badge">solid</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-header">
+          <div class="skill-icon c-lang">C</div>
+          <h3 class="skill-card-title">Systems / C</h3>
+        </div>
+        <ul class="skill-list">
+          <li><span class="label">C fundamentals</span> <span class="skill-badge learning">learning</span></li>
+          <li><span class="label">Memory &amp; pointers</span> <span class="skill-badge learning">learning</span></li>
+          <li><span class="label">Logical problem solving</span> <span class="skill-badge applying">applying</span></li>
+          <li><span class="label">How programs actually run</span> <span class="skill-badge learning">exploring</span></li>
+          <li><span class="label">Low-level thinking</span> <span class="skill-badge applying">applying</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects-section">
+  <div class="container">
+    <p class="section-tag">// projects</p>
+    <h2 class="section-title">Things I've built.</h2>
+    <div class="projects-grid">
+
+      <a href="https://github.com/Tarantado-sys/simple-server" class="project-card">
+        <div class="project-card-top">
+          <span class="project-icon">.html .py</span>
+          <span class="project-arrow">↗</span>
+        </div>
+        <h3 class="project-title">Simple Server</h3>
+        <p class="project-desc">A Simple Flask Server.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">Python</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/Tarantado-sys/Luckfox-Cyber-Deck" class="project-card">
+        <div class="project-card-top">
+          <span class="project-icon">.c .py .sh</span>
+          <span class="project-arrow">↗</span>
+        </div>
+        <h3 class="project-title">Luckfox Pico Cyberdeck</h3>
+        <p class="project-desc">A cyberdeck based on the Luckfox Pico Plus RV1103 with the Raspberry Pi Pico RP2040 and ST7789 TFT Display.</p>
+        <div class="project-tags">
+          <span class="tag">C</span>
+          <span class="tag">Python</span>
+          <span class="tag">Shell Script</span>
+          <span class="tag">Embedded Systems</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <p class="section-tag">// contact</p>
+    <h2 class="section-title">Let's work.</h2>
+    <div class="contact-inner">
+      <p>
+        Need a simple site built, a layout fixed, or a small frontend project done?
+        I'm open to freelance work. I'm honest about what I can and can't do yet, but I'll always deliver, and I'll always improve.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:zildjianmsantos254@gmail.com" class="btn btn-primary">Email me</a>
+        <a href="https://github.com/Tarantado-sys" class="btn btn-ghost">GitHub</a>
+        <a href="https://linkedin.com/in/zildjian-m-santos-75b4aa25a" class="btn btn-ghost">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <p class="footer-text">// built by <span>Zildjian Santos</span> — still learning, always shipping</p>
+    <p class="footer-text">2026<span> ·</span> HTML + CSS + C + PY</p>
+  </div>
+</footer>
+
+</body>
+</html>
